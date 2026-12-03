@@ -2990,7 +2990,7 @@ async function finalizeSentMessageAttribution(baseNum, expectedFileName){
       return newFiles;
     }
     if(attempt < 3){
-      await new Promise(r => setTimeout(r, 300));
+      await new Promise(r => setTimeout(r, 900));
     }
   }
   return [];
@@ -3941,7 +3941,7 @@ function handlePressStart(e){
   holdTimer = setTimeout(() => {
     isHoldRecording = true;
     startRecording();
-  }, 350);
+  }, 200);
 }
 
 function handlePressMove(e){
