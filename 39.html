@@ -2990,7 +2990,7 @@ async function finalizeSentMessageAttribution(baseNum, expectedFileName){
       return newFiles;
     }
     if(attempt < 3){
-      await new Promise(r => setTimeout(r, 900));
+      await new Promise(r => setTimeout(r, 300));
     }
   }
   return [];
