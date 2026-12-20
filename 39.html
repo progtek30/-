@@ -215,7 +215,6 @@
 
     .rec-row{display:flex;align-items:flex-start;gap:5px;max-width:94%;align-self:flex-start;}
     .rec-row.rec-mine{align-self:flex-end;}
-
     .rec-col{display:flex;flex-direction:column;min-width:0;}
 
     .rec-bubble{
@@ -276,9 +275,7 @@
       flex:1;height:24px;display:flex;align-items:center;gap:1px;cursor:pointer;
       min-width:0;touch-action:none;user-select:none;
     }
-    .wf-bar{
-      flex:1 1 0;min-width:1px;border-radius:2px;background:#D1D7DB;pointer-events:none;
-    }
+    .wf-bar{flex:1 1 0;min-width:1px;border-radius:2px;background:#D1D7DB;pointer-events:none;}
     .wf-bar.played{background:var(--accent);}
     .wf-thumb{
       position:absolute;
@@ -294,8 +291,7 @@
       transition:transform .1s ease, background .15s;
       z-index:2;
     }
-    .waveform.scrubbing .wf-thumb,
-    .wf-thumb:active{
+    .waveform.scrubbing .wf-thumb, .wf-thumb:active{
       cursor:grabbing;
       transform:translate(50%,-50%) scale(1.22);
       background:var(--accent-dark);
@@ -353,17 +349,8 @@
     }
     .copy-mini-btn:hover:not(:disabled){background:rgba(0,0,0,.06);color:var(--text);}
     .copy-mini-btn:disabled{opacity:.45;cursor:default;}
-    .transcript-footer{
-      display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:3px;
-    }
-    .tts-text{
-      margin:0;
-      font-size:.9rem;
-      line-height:1.5;
-      color:var(--text);
-      white-space:pre-wrap;
-      word-break:break-word;
-    }
+    .transcript-footer{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:3px;}
+    .tts-text{margin:0;font-size:.9rem;line-height:1.5;color:var(--text);white-space:pre-wrap;word-break:break-word;}
 
     .transcript-wrap{width:330px;max-width:100%;margin-top:2px;}
     .rec-row.rec-mine .transcript-wrap{align-self:flex-end;}
@@ -379,16 +366,9 @@
       box-shadow:0 1px 1px rgba(0,0,0,.06);
     }
     .rec-row.rec-mine .transcript-box{background:var(--mine-bg);}
-    .transcript-text{
-      font-size:.82rem;line-height:1.5;color:var(--text-dim);white-space:pre-wrap;margin:0;
-    }
-    .transcript-text.collapsed{
-      display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
-    }
-    .transcript-toggle{
-      background:none;border:none;cursor:pointer;padding:0;
-      font-size:.76rem;color:var(--accent-dark);font-weight:600;
-    }
+    .transcript-text{font-size:.82rem;line-height:1.5;color:var(--text-dim);white-space:pre-wrap;margin:0;}
+    .transcript-text.collapsed{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;}
+    .transcript-toggle{background:none;border:none;cursor:pointer;padding:0;font-size:.76rem;color:var(--accent-dark);font-weight:600;}
     .transcript-toggle:hover{text-decoration:underline;}
     .transcript-text.error{color:var(--danger);}
 
@@ -410,11 +390,7 @@
       display:flex;align-items:center;justify-content:center;
       border:2px solid var(--surface);
     }
-    .rec-row.rec-mine .voice-avatar-badge{
-      left:auto;right:-2px;
-      border-color:var(--mine-bg);
-      background:var(--accent-dark);
-    }
+    .rec-row.rec-mine .voice-avatar-badge{left:auto;right:-2px;border-color:var(--mine-bg);background:var(--accent-dark);}
     .voice-avatar-badge svg{width:8px;height:8px;color:#fff;}
 
     .voice-tooltip{
@@ -446,9 +422,7 @@
       border:5px solid transparent;
       border-top-color:#20272B;
     }
-    .voice-tooltip.show{
-      opacity:1;visibility:visible;transform:translateY(0);pointer-events:auto;
-    }
+    .voice-tooltip.show{opacity:1;visibility:visible;transform:translateY(0);pointer-events:auto;}
     .voice-tooltip b{display:block;font-size:.78rem;margin-bottom:3px;font-weight:600;}
     .voice-tooltip .tt-row{color:#C3CBD1;}
     .voice-tooltip .tt-dur{color:#fff;}
@@ -477,7 +451,6 @@
 
     .status-text{font-size:.82rem;color:var(--text-dim);}
     .status-text.error{color:var(--danger);}
-
     .empty-state, .status-line{
       text-align:center;color:var(--text-dim);font-size:.9rem;
       padding:40px 16px;line-height:1.6;white-space:pre-line;
@@ -503,49 +476,25 @@
     #bottombar button.attach:hover{background:var(--bg);color:var(--text);}
     #bottombar button.attach svg{width:19px;height:19px;}
 
-    #recTimer{
-      flex:1;
-      font-size:.86rem;
-      color:var(--text-dim);
-      display:none;
-      align-items:center;
-      gap:8px;
-    }
+    #recTimer{flex:1;font-size:.86rem;color:var(--text-dim);display:none;align-items:center;gap:8px;}
     #recTimer .dot{width:8px;height:8px;border-radius:50%;background:var(--danger);animation:pulse 1s infinite;}
     @keyframes pulse{0%,100%{opacity:1;}50%{opacity:.25;}}
 
     #textMsgInput{
-      flex:1;
-      min-width:0;
-      height:38px;
-      padding:8px 14px;
-      border:1px solid var(--border);
-      border-radius:20px;
-      background:#F7F8F9;
-      color:var(--text);
-      font-family:inherit;
-      font-size:.9rem;
+      flex:1;min-width:0;height:38px;padding:8px 14px;
+      border:1px solid var(--border);border-radius:20px;background:#F7F8F9;
+      color:var(--text);font-family:inherit;font-size:.9rem;
       transition:background .15s, border-color .15s;
     }
-    #textMsgInput:focus{
-      background:#fff;
-      border-color:var(--accent);
-      outline:none;
-    }
-    #textMsgInput::placeholder{
-      color:var(--text-faint);
-      font-size:.84rem;
-    }
+    #textMsgInput:focus{background:#fff;border-color:var(--accent);outline:none;}
+    #textMsgInput::placeholder{color:var(--text-faint);font-size:.84rem;}
 
     #actionBtn{
       width:44px;height:44px;border-radius:50%;border:none;
-      background:var(--header);color:#fff;
-      cursor:pointer;flex-shrink:0;
+      background:var(--header);color:#fff;cursor:pointer;flex-shrink:0;
       display:flex;align-items:center;justify-content:center;
       transition:transform .12s, background .15s;
-      user-select:none;
-      -webkit-user-select:none;
-      touch-action:manipulation;
+      user-select:none;-webkit-user-select:none;touch-action:manipulation;
     }
     #actionBtn:hover{background:var(--accent-dark);}
     #actionBtn svg{width:17px;height:17px;}
@@ -556,8 +505,7 @@
 
     .ov{
       position:fixed;inset:0;background:rgba(15,17,25,.55);
-      display:none;align-items:center;justify-content:center;z-index:50;
-      padding:16px;
+      display:none;align-items:center;justify-content:center;z-index:50;padding:16px;
     }
     .ov.open{display:flex;}
     .ov-box{
@@ -585,9 +533,7 @@
       padding:10px 12px;font-size:.74rem;color:#8A6100;margin-top:16px;line-height:1.55;
     }
     .ov-box .warn svg{width:15px;height:15px;flex-shrink:0;margin-top:2px;color:#B8860B;}
-    .ov-box input[type="text"][readonly].masked-field{
-      background:#EDEEF0;color:var(--text-faint);cursor:not-allowed;letter-spacing:2px;
-    }
+    .ov-box input[type="text"][readonly].masked-field{background:#EDEEF0;color:var(--text-faint);cursor:not-allowed;letter-spacing:2px;}
     .ov-box .btnrow{display:flex;gap:10px;margin-top:20px;}
     .ov-box .btnrow button{
       flex:1;padding:11px;border-radius:8px;border:none;font-size:.9rem;font-weight:600;cursor:pointer;font-family:inherit;
@@ -600,32 +546,26 @@
 
     .settings-systems-title{font-size:.8rem;font-weight:600;color:var(--text-dim);margin-bottom:8px;}
     #settingsSystemsList{
-      display:flex;flex-direction:column;gap:6px;
-      max-height:220px;overflow-y:auto;
-      margin-bottom:18px;padding-bottom:2px;
-      border-bottom:1px solid var(--border);
+      display:flex;flex-direction:column;gap:6px;max-height:220px;overflow-y:auto;
+      margin-bottom:18px;padding-bottom:2px;border-bottom:1px solid var(--border);
     }
     .settings-sys-row{
-      display:flex;align-items:center;gap:10px;
-      padding:8px 10px;border-radius:8px;
-      background:var(--bg);cursor:pointer;
-      transition:background .15s;
+      display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:8px;
+      background:var(--bg);cursor:pointer;transition:background .15s;
     }
     .settings-sys-row:hover{background:#E4F7F1;}
     .settings-sys-row.active{background:#D9FDD3;}
     .settings-sys-row .settings-sys-avatar{
       width:34px;height:34px;border-radius:50%;flex-shrink:0;
-      background:var(--accent);color:#fff;
-      display:flex;align-items:center;justify-content:center;
+      background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;
     }
     .settings-sys-row .settings-sys-avatar svg{width:17px;height:17px;}
     .settings-sys-row .settings-sys-info{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px;}
     .settings-sys-row .settings-sys-info b{font-size:.9rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:600;}
     .settings-sys-row .settings-sys-info span{font-size:.72rem;color:var(--text-faint);}
     .settings-sys-row .settings-sys-del{
-      flex-shrink:0;width:28px;height:28px;border-radius:50%;
-      border:none;background:transparent;color:var(--text-faint);
-      display:flex;align-items:center;justify-content:center;cursor:pointer;
+      flex-shrink:0;width:28px;height:28px;border-radius:50%;border:none;background:transparent;
+      color:var(--text-faint);display:flex;align-items:center;justify-content:center;cursor:pointer;
     }
     .settings-sys-row .settings-sys-del:hover{background:rgba(220,38,38,.1);color:var(--danger);}
     .settings-sys-row .settings-sys-del svg{width:15px;height:15px;}
@@ -652,16 +592,10 @@
     }
     .wizard-link:hover{text-decoration:underline;}
 
-    .guides-box{
-      max-width:760px;width:100%;height:min(640px,88vh);
-      display:flex;flex-direction:column;padding:0;overflow:hidden;
-    }
+    .guides-box{max-width:760px;width:100%;height:min(640px,88vh);display:flex;flex-direction:column;padding:0;overflow:hidden;}
     .guides-header{display:flex;align-items:center;justify-content:space-between;padding:22px 24px 0;}
     .guides-header h2{margin:0;}
-    .guides-close-x{
-      background:none;border:none;color:var(--text-faint);cursor:pointer;
-      padding:6px;border-radius:50%;display:flex;flex-shrink:0;
-    }
+    .guides-close-x{background:none;border:none;color:var(--text-faint);cursor:pointer;padding:6px;border-radius:50%;display:flex;flex-shrink:0;}
     .guides-close-x:hover{background:var(--bg);color:var(--text);}
     .guides-close-x svg{width:19px;height:19px;}
     .guides-body{flex:1;min-height:0;display:flex;gap:20px;padding:16px 24px 22px;}
@@ -687,30 +621,20 @@
     .guide-panel{display:none;}
     .guide-panel.active{display:block;}
     .guide-panel h3{margin:0 0 10px;font-size:1.05rem;font-weight:700;display:flex;align-items:center;gap:9px;}
-    .guide-req{
-      font-size:.68rem;font-weight:700;color:var(--accent-dark);background:#E4F7F1;
-      padding:2px 8px;border-radius:20px;
-    }
+    .guide-req{font-size:.68rem;font-weight:700;color:var(--accent-dark);background:#E4F7F1;padding:2px 8px;border-radius:20px;}
     .guide-req.optional{color:var(--text-dim);background:var(--bg);}
     @media (max-width:600px){
       .guides-box{height:92vh;}
       .guides-body{flex-direction:column;padding:12px 16px 16px;gap:10px;}
-      .guides-nav{
-        width:100%;flex-direction:row;overflow-x:auto;overflow-y:visible;
-        border-left:none;border-bottom:1px solid var(--border);padding-left:0;padding-bottom:10px;
-      }
+      .guides-nav{width:100%;flex-direction:row;overflow-x:auto;overflow-y:visible;border-left:none;border-bottom:1px solid var(--border);padding-left:0;padding-bottom:10px;}
       .guides-nav-item{flex-shrink:0;white-space:nowrap;}
     }
 
     .preview-player{display:flex;align-items:center;gap:12px;margin-top:6px;}
     .preview-player .play-btn{flex-shrink:0;}
     .preview-wave-row{flex:1;min-width:0;display:flex;align-items:center;gap:8px;}
-    .preview-progress{
-      flex:1;height:6px;border-radius:3px;background:var(--border);cursor:pointer;position:relative;
-    }
-    .preview-progress-fill{
-      position:absolute;top:0;right:0;height:100%;width:0%;border-radius:3px;background:var(--accent);
-    }
+    .preview-progress{flex:1;height:6px;border-radius:3px;background:var(--border);cursor:pointer;position:relative;}
+    .preview-progress-fill{position:absolute;top:0;right:0;height:100%;width:0%;border-radius:3px;background:var(--accent);}
     #previewTimeLabel{min-width:32px;}
     .preview-btnrow{gap:8px;}
     .preview-btnrow button{padding:10px 4px;font-size:.82rem;}
@@ -824,7 +748,7 @@
   </header>
 
   <div id="list">
-    <div class="status-line" id="statusLine">יש להתחבר עם חשבון Google כדי להמשיך</div>
+    <div class="status-line" id="statusLine">יש להתחבר עם חשבון Google כדי להמשיך…</div>
   </div>
 
   <div id="homeScreen">
@@ -838,7 +762,7 @@
     <input type="file" id="fileInput" accept="audio/*">
     <input type="text" id="textMsgInput" placeholder="הקלד הודעה" aria-label="הקלד הודעה" autocomplete="off">
     <div id="recTimer"><span class="dot"></span><span id="recTimerText">00:00</span></div>
-    <button type="button" id="actionBtn" title="הקלטה" aria-label="הקלטה">
+    <button id="actionBtn" title="הקלטה" aria-label="הקלטה">
       <svg id="micIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/></svg>
     </button>
   </div>
@@ -908,7 +832,7 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
       </span>
       <span class="wizard-entry-text">
-        <b>יצירת קישור הזמנהלחברי הקבוצה</b>
+        <b>יצירת קישור הזמנה לחברי הקבוצה</b>
         <span>קישור שנכנס ישירות למערכת הזו</span>
       </span>
     </button>
@@ -952,7 +876,7 @@
 
         <div class="guide-panel" id="guidePanelContacts">
           <h3>אנשי קשר והרשאות <span class="guide-req">Apps Script</span></h3>
-          <p class="wizard-text">עמודות הגיליון: <bdi dir="ltr">SystemKey, ContactId, Name, Phone, PhotoUrl, UpdatedAt, Status, Email</bdi>.</p>
+          <p class="wizard-text">עמודות הגיליון: <bdi dir="ltr">SystemKey, ContactId, Name, Phone, PhotoUrl, UpdatedAt, Status, Email, Systems</bdi>.</p>
           <p class="wizard-text">סטטוסים נתמכים: <bdi dir="ltr">user</bdi>, <bdi dir="ltr">pending</bdi>, <bdi dir="ltr">admin</bdi>, <bdi dir="ltr">blocked1</bdi>, <bdi dir="ltr">blocked2</bdi>.</p>
         </div>
 
@@ -973,7 +897,7 @@
 <div id="contactsOverlay" class="ov">
   <div class="ov-box">
     <h2>אנשי קשר</h2>
-    <div class="sub">ניהול אנשי קשר, אימיילים וסטטוסים בגיליון Google Sheets.</div>
+    <div class="sub">ניהול אנשי קשר, אימיילים, מערכות מחוברות וסטטוסים בגיליון Google Sheets.</div>
     <div id="contactsList"></div>
     <div class="btnrow">
       <button class="secondary" id="closeContactsBtn">סגירה</button>
@@ -1005,6 +929,9 @@
 
     <label for="contactEmailInput">אימייל Google</label>
     <input type="text" id="contactEmailInput" placeholder="user@gmail.com" dir="ltr">
+
+    <label for="contactSystemsInput">מערכות מחוברות (מופרד בפסיקים)</label>
+    <input type="text" id="contactSystemsInput" placeholder="0773465960:1234" dir="ltr">
 
     <label for="contactStatusInput">סטטוס</label>
     <select id="contactStatusInput">
@@ -1168,7 +1095,7 @@ function initGoogleIdentityServices(){
     setTimeout(initGoogleIdentityServices, 150);
     return;
   }
-  if(!GOOGLE_CLIENT_ID || GOOGLE_CLIENT_ID.startsWith('YOUR_GOOGLE_CLIENT_ID')) return;
+  if(!GOOGLE_CLIENT_ID || GOOGLE_CLIENT_ID.startsWith('507885675975-4q0ghmgdblq807pa5bc66o8smg2rajs8.apps.googleusercontent.com')) return;
   google.accounts.id.initialize({
     client_id: GOOGLE_CLIENT_ID,
     callback: window.onGoogleSignInCallback,
@@ -1183,9 +1110,7 @@ function initGoogleIdentityServices(){
   });
 }
 
-gSignOutBtn.onclick = () => {
-  performSignOut();
-};
+gSignOutBtn.onclick = () => performSignOut();
 
 function performSignOut(){
   clearAutoPlayChainTimer();
@@ -1505,6 +1430,36 @@ function applyRolePermissionsUI(){
   uploadBtn.disabled = !allowSend;
 }
 
+async function registerSystemForCurrentUser(sys){
+  if(!googleSession || !googleSession.email) return null;
+  const apiUrl = (sys.contactsApi || '').trim();
+  if(!apiUrl || (sys.contactsSource || 'appsscript') !== 'appsscript') return null;
+
+  try{
+    const res = await fetch(apiUrl, {
+      method: 'POST',
+      headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+      body: JSON.stringify({
+        action: 'register_system',
+        email: googleSession.email,
+        name: (currentSheetUser && currentSheetUser.name) || googleSession.name || googleSession.email,
+        phone: (currentSheetUser && currentSheetUser.phone) || '',
+        photo: (currentSheetUser && currentSheetUser.photo) || googleSession.picture || '',
+        SystemKey: sys.token
+      })
+    });
+    if(!res.ok) throw new Error('HTTP ' + res.status);
+    const data = await res.json();
+    if(data.status === 'success' && data.isFirstOwner){
+      showToast('המערכת נרשמה על שמך! אתה הראשון שנרשם אליה (admin)');
+    }
+    return data;
+  }catch(err){
+    console.warn('שגיאה ברישום המערכת תחת החשבון:', err.message);
+    return null;
+  }
+}
+
 async function verifyGoogleUserAndLoad(silent = false){
   if(authCheckInFlight) return;
   authCheckInFlight = true;
@@ -1536,7 +1491,8 @@ async function verifyGoogleUserAndLoad(silent = false){
         phone: '',
         photo: googleSession.picture || '',
         email: googleSession.email,
-        status: 'user'
+        status: 'user',
+        systems: token
       };
       renderGoogleAuthBar();
       applyRolePermissionsUI();
@@ -1560,7 +1516,7 @@ async function verifyGoogleUserAndLoad(silent = false){
       regNameInput.value = googleSession.name || '';
       regPhoneInput.value = '';
       registerOverlay.classList.add('open');
-      if(!silent) setStatus('משתמש חדש זוהה. יש להשלים פרטים בחלון ההרשמה כדי לעבור למצב ממתין.');
+      if(!silent) setStatus('משתמש חדש זוהה. יש להשלים פרטים בחלון ההרשמה.');
       return;
     }
 
@@ -1576,7 +1532,8 @@ async function verifyGoogleUserAndLoad(silent = false){
         phone: packPhoneForMeta(ud.Phone || ''),
         photo: ud.PhotoUrl || googleSession.picture || '',
         email: ud.Email || googleSession.email,
-        status: st
+        status: st,
+        systems: ud.Systems || ''
       };
       renderGoogleAuthBar();
       applyRolePermissionsUI();
@@ -1661,7 +1618,8 @@ sendRegisterBtn.onclick = async () => {
       phone,
       photo: googleSession.picture || '',
       email: googleSession.email,
-      status: statusAfterReg
+      status: statusAfterReg,
+      systems: getToken()
     };
     registerOverlay.classList.remove('open');
     renderGoogleAuthBar();
@@ -1836,7 +1794,7 @@ document.getElementById('settingsBtn').onclick = () => {
 document.getElementById('closeSettingsBtn').onclick = closeSettings;
 document.getElementById('refreshBtn').onclick = () => verifyGoogleUserAndLoad();
 
-document.getElementById('saveSettingsBtn').onclick = () => {
+document.getElementById('saveSettingsBtn').onclick = async () => {
   setSpeechApiKey(speechApiKeyInput.value);
   const sys = getActiveSystem();
   if(sys && sys.invited){
@@ -1850,7 +1808,9 @@ document.getElementById('saveSettingsBtn').onclick = () => {
   const t = tokenInput.value.trim();
   const e = extInput.value.trim() || '10/2';
   if(!t){ alert('נא להזין טוקן'); return; }
-  upsertActiveSystem({
+
+  const isNewSystem = !sys;
+  const savedSys = upsertActiveSystem({
     token: t,
     ext: e,
     label: labelInput.value.trim(),
@@ -1858,6 +1818,11 @@ document.getElementById('saveSettingsBtn').onclick = () => {
     contactsApi: contactsApiInput.value.trim(),
     contactsSource: contactsSourceInput.value
   });
+
+  if(isNewSystem && googleSession && googleSession.email){
+    await registerSystemForCurrentUser(savedSys);
+  }
+
   prevSystemIdBeforeAdd = null;
   closeSettings();
   showConversation();
@@ -1865,6 +1830,10 @@ document.getElementById('saveSettingsBtn').onclick = () => {
 };
 
 document.getElementById('addAnotherSystemBtn').onclick = () => {
+  if(!googleSession || !googleSession.email){
+    showToast('יש להתחבר קודם עם חשבון Google כדי להוסיף מערכת');
+    return;
+  }
   prevSystemIdBeforeAdd = getActiveSystemId();
   setActiveSystemId(null);
   openSettings();
@@ -1929,6 +1898,10 @@ function enterSystem(id){
 }
 backHomeBtn.onclick = showHome;
 homeAddBtn.onclick = () => {
+  if(!googleSession || !googleSession.email){
+    showToast('יש להתחבר קודם עם חשבון Google כדי להוסיף מערכת');
+    return;
+  }
   prevSystemIdBeforeAdd = getActiveSystemId();
   setActiveSystemId(null);
   openSettings();
@@ -2009,7 +1982,15 @@ async function loadSystemRowPreview(sys, row){
           const rows = await res.json();
           return (Array.isArray(rows) ? rows : [])
             .filter(r => r && r.ContactId && !String(r.ContactId||'').startsWith('rec:'))
-            .map(r => ({ id: r.ContactId, name: r.Name, phone: packPhoneForMeta(r.Phone), photo: r.PhotoUrl || '', status: r.Status || 'user', email: r.Email || '' }));
+            .map(r => ({
+              id: r.ContactId,
+              name: r.Name,
+              phone: packPhoneForMeta(r.Phone),
+              photo: r.PhotoUrl || '',
+              status: r.Status || 'user',
+              email: r.Email || '',
+              systems: r.Systems || ''
+            }));
         }catch(err){ return []; }
       })()
     ]);
@@ -2052,11 +2033,9 @@ async function sendTzintuk(){
   if(callerId) params.set('callerId', callerId);
   try{
     const res = await fetch(BASE_URL + 'RunTzintuk?' + params.toString());
-    if (res.ok) {
-      const data = await res.json().catch(() => ({}));
-      if(data.responseStatus && data.responseStatus !== 'OK'){
-        console.warn('שליחת הצינתוק לרשימה נכשלה:', data.message || data.responseStatus);
-      }
+    const data = await res.json();
+    if(data.responseStatus !== 'OK'){
+      console.warn('שליחת הצינתוק לרשימה נכשלה:', data.message || data.responseStatus);
     }
   }catch(err){
     console.warn('שגיאה בשליחת הצינתוק לרשימה:', err.message);
@@ -2064,7 +2043,7 @@ async function sendTzintuk(){
 }
 
 const ICON_PERSON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>';
-const ICON_PENCIL = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 2 2h14a2 2 0 0 2 2-2v-7"/><path d="M18.5 2.5a2.12 2.12 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>';
+const ICON_PENCIL = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.12 2.12 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>';
 
 const contactsOverlay = document.getElementById('contactsOverlay');
 const contactsList = document.getElementById('contactsList');
@@ -2077,6 +2056,7 @@ const removePhotoBtn = document.getElementById('removePhotoBtn');
 const contactNameInput = document.getElementById('contactNameInput');
 const contactPhoneInput = document.getElementById('contactPhoneInput');
 const contactEmailInput = document.getElementById('contactEmailInput');
+const contactSystemsInput = document.getElementById('contactSystemsInput');
 const contactStatusInput = document.getElementById('contactStatusInput');
 const contactIsMeInput = document.getElementById('contactIsMeInput');
 const deleteContactBtn = document.getElementById('deleteContactBtn');
@@ -2110,7 +2090,8 @@ function getMeContact(){
       phone: packPhoneForMeta(currentSheetUser.phone || ''),
       photo: currentSheetUser.photo || (googleSession && googleSession.picture) || '',
       email: currentSheetUser.email || (googleSession && googleSession.email) || '',
-      status: currentUserRole || 'user'
+      status: currentUserRole || 'user',
+      systems: currentSheetUser.systems || ''
     };
   }
   return null;
@@ -2145,7 +2126,8 @@ async function fetchContactsFromServer(){
         phone: packPhoneForMeta(r.Phone || ''),
         photo: r.PhotoUrl || '',
         status: String(r.Status || 'user').toLowerCase(),
-        email: String(r.Email || '')
+        email: String(r.Email || ''),
+        systems: String(r.Systems || '')
       }));
 
     if(googleSession && googleSession.email){
@@ -2158,7 +2140,8 @@ async function fetchContactsFromServer(){
           phone: packPhoneForMeta(meRow.phone),
           photo: meRow.photo,
           email: meRow.email,
-          status: meRow.status
+          status: meRow.status,
+          systems: meRow.systems
         };
         renderGoogleAuthBar();
         applyRolePermissionsUI();
@@ -2242,6 +2225,7 @@ async function saveRecordingAttribution(fileName){
     PhotoUrl: senderPhoto,
     Status: currentUserRole || 'user',
     Email: senderEmail,
+    Systems: '',
     UpdatedAt: new Date().toISOString()
   };
   try{
@@ -2280,6 +2264,7 @@ async function saveContactToServer(contact){
     PhotoUrl: contact.photo || '',
     Status: contact.status || 'user',
     Email: contact.email || '',
+    Systems: contact.systems || token,
     UpdatedAt: new Date().toISOString()
   };
   let res;
@@ -2417,7 +2402,7 @@ function renderContactsList(){
       '<button type="button" class="delete-btn" aria-label="עריכה">' + ICON_PENCIL + '</button>';
     row.querySelector('.c-name').textContent = (contact.name || '(ללא שם)');
     row.querySelector('.c-phone').textContent = (contact.phone || '') + (contact.email ? ' · ' + contact.email : '');
-    row.querySelector('.c-status').textContent = 'סטטוס: ' + (contact.status || 'user');
+    row.querySelector('.c-status').textContent = 'סטטוס: ' + (contact.status || 'user') + (contact.systems ? ' · מערכות: ' + contact.systems : '');
     row.onclick = () => {
       if(currentUserRole !== 'admin'){
         alert('למשתמש רגיל אין אפשרות לשנות אנשי קשר.');
@@ -2456,6 +2441,7 @@ function openContactEdit(id, prefillPhone){
   contactNameInput.value = contact ? contact.name || '' : '';
   contactPhoneInput.value = contact ? (contact.phone || '') : (packPhoneForMeta(prefillPhone) || '');
   contactEmailInput.value = contact ? (contact.email || '') : '';
+  contactSystemsInput.value = contact ? (contact.systems || '') : getToken();
   contactStatusInput.value = contact ? (contact.status || 'user') : 'user';
   contactIsMeInput.checked = contact ? (contact.id === getMeContactId()) : false;
   deleteContactBtn.style.display = contact ? '' : 'none';
@@ -2481,16 +2467,8 @@ document.getElementById('contactsBtn').onclick = openContacts;
 document.getElementById('closeContactsBtn').onclick = closeContacts;
 document.getElementById('addContactBtn').onclick = () => openContactEdit(null);
 document.getElementById('cancelContactEditBtn').onclick = closeContactEdit;
-avatarPickBtn.onclick = (e) => {
-  e.preventDefault();
-  e.stopPropagation();
-  contactPhotoInput.click();
-};
-document.getElementById('changePhotoBtn').onclick = (e) => {
-  e.preventDefault();
-  e.stopPropagation();
-  contactPhotoInput.click();
-};
+avatarPickBtn.onclick = () => contactPhotoInput.click();
+document.getElementById('changePhotoBtn').onclick = () => contactPhotoInput.click();
 removePhotoBtn.onclick = () => {
   pendingAvatarPhoto = null;
   contactPhotoInput.value = '';
@@ -2503,11 +2481,12 @@ saveContactBtn.onclick = async () => {
   const name = contactNameInput.value.trim();
   const phone = packPhoneForMeta(contactPhoneInput.value.trim());
   const email = contactEmailInput.value.trim();
+  const systems = contactSystemsInput.value.trim() || getToken();
   const status = contactStatusInput.value || 'user';
   if(!name){ alert('נא להזין שם'); return; }
   if(!phone){ alert('נא להזין מספר טלפון'); return; }
   const id = editingContactId || ((window.crypto && crypto.randomUUID) ? crypto.randomUUID() : 'c' + Date.now() + Math.random().toString(16).slice(2));
-  const contact = { id, name, phone, email, status, photo: pendingAvatarPhoto || '' };
+  const contact = { id, name, phone, email, systems, status, photo: pendingAvatarPhoto || '' };
   saveContactBtn.disabled = true;
   saveContactBtn.textContent = 'שומר…';
   try{
@@ -2664,36 +2643,10 @@ const ICON_CHECK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" s
 const ICON_PLUS = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>';
 
 let sharedAudioCtx = null;
-
-function ensureAudioContext(){
-  const AudioCtx = window.AudioContext || window.webkitAudioContext;
-  if(!AudioCtx) return null;
-  if(!sharedAudioCtx || sharedAudioCtx.state === 'closed'){
-    sharedAudioCtx = new AudioCtx();
-  }
-  return sharedAudioCtx;
-}
-
-function unlockAudioContext(){
-  try{
-    const ctx = ensureAudioContext();
-    if(ctx && ctx.state === 'suspended'){
-      ctx.resume().catch(() => {});
-    }
-  }catch(err){}
-}
-
-document.addEventListener('pointerdown', unlockAudioContext, { passive: true });
-document.addEventListener('keydown', unlockAudioContext, { passive: true });
-
 function playChime(){
   try{
-    const ctx = ensureAudioContext();
-    if(!ctx) return;
-    if(ctx.state === 'suspended'){
-      ctx.resume().catch(() => {});
-      return;
-    }
+    if(!sharedAudioCtx) sharedAudioCtx = new (window.AudioContext || window.webkitAudioContext)();
+    const ctx = sharedAudioCtx;
     const now = ctx.currentTime;
     const notes = [
       {freq:740, start:0,     dur:0.11},
@@ -2716,12 +2669,8 @@ function playChime(){
 
 function playUploadChime(){
   try{
-    const ctx = ensureAudioContext();
-    if(!ctx) return;
-    if(ctx.state === 'suspended'){
-      ctx.resume().catch(() => {});
-      return;
-    }
+    if(!sharedAudioCtx) sharedAudioCtx = new (window.AudioContext || window.webkitAudioContext)();
+    const ctx = sharedAudioCtx;
     const now = ctx.currentTime;
     const o = ctx.createOscillator();
     const g = ctx.createGain();
@@ -2739,7 +2688,6 @@ function playUploadChime(){
 
 function setStatus(msg, isError){
   stopActiveAudioPlayback();
-  revokeAllWaveformBlobUrls();
   listEl.innerHTML = '';
   const div = document.createElement('div');
   div.className = 'status-line' + (isError ? ' error' : '');
@@ -2867,19 +2815,6 @@ async function fetchFileList(token, ext){
   return files;
 }
 
-const activeWaveformBlobUrls = new Set();
-
-function registerWaveformBlobUrl(url){
-  if(url && url.startsWith('blob:')) activeWaveformBlobUrls.add(url);
-}
-
-function revokeAllWaveformBlobUrls(){
-  activeWaveformBlobUrls.forEach(url => {
-    try{ URL.revokeObjectURL(url); }catch(err){}
-  });
-  activeWaveformBlobUrls.clear();
-}
-
 async function loadRecordings(){
   const token = getToken();
   const ext = getExt();
@@ -2922,7 +2857,6 @@ async function loadRecordings(){
     return;
   }
 
-  revokeAllWaveformBlobUrls();
   listEl.innerHTML = '';
   renderedFileNames = new Set();
   for(const file of files){
@@ -3061,7 +2995,6 @@ async function computeWaveform(url){
     const max = Math.max(...peaks, 0.0001);
     const contentType = res.headers.get('content-type') || 'audio/mpeg';
     const blobUrl = URL.createObjectURL(new Blob([buf], {type: contentType}));
-    registerWaveformBlobUrl(blobUrl);
     return { peaks: peaks.map(p => Math.max(0.12, p/max)), duration: audioBuf.duration, blobUrl };
   }catch(err){
     return null;
@@ -3144,7 +3077,6 @@ document.addEventListener('click', (e) => {
 function buildTextItem(file, token, ext){
   const row = document.createElement('div');
   row.className = 'rec-row';
-
   const col = document.createElement('div');
   col.className = 'rec-col';
 
@@ -3160,9 +3092,7 @@ function buildTextItem(file, token, ext){
       { id: null, name: attribution.name, phone: packPhoneForMeta(attribution.phone), photo: attribution.photo, email: attribution.email || '', status: attribution.status || 'user' };
   }
 
-  if(isMessageMine(contact, attribution, matchedPhone)){
-    row.classList.add('rec-mine');
-  }
+  if(isMessageMine(contact, attribution, matchedPhone)) row.classList.add('rec-mine');
 
   const displayName = contact ? contact.name : (matchedPhone || 'מערכת');
   const userStatus = contact ? (contact.status || 'user') : (attribution ? (attribution.status || 'user') : '');
@@ -3292,7 +3222,6 @@ function buildMessageItem(file, token, ext){
 function buildRecItem(file, token, ext){
   const row = document.createElement('div');
   row.className = 'rec-row';
-
   const col = document.createElement('div');
   col.className = 'rec-col';
 
@@ -3400,14 +3329,12 @@ function buildRecItem(file, token, ext){
 
   waveRow.appendChild(waveform);
   waveRow.appendChild(timeLabel);
-
   mainControls.appendChild(playBtn);
   mainControls.appendChild(waveRow);
   bubble.appendChild(mainControls);
 
   const avatarWrap = document.createElement('div');
   avatarWrap.className = 'voice-avatar-wrap';
-
   const avatar = document.createElement('div');
   avatar.className = 'voice-avatar';
   avatar.tabIndex = 0;
@@ -3419,7 +3346,6 @@ function buildRecItem(file, token, ext){
 
   const tooltip = document.createElement('div');
   tooltip.className = 'voice-tooltip';
-
   const ttName = document.createElement('b');
   ttName.textContent = displayName;
   tooltip.appendChild(ttName);
@@ -3518,12 +3444,10 @@ function buildRecItem(file, token, ext){
 
   const metaRow = document.createElement('div');
   metaRow.className = 'rec-meta-row';
-
   const transcriptWrap = document.createElement('div');
   transcriptWrap.className = 'transcript-wrap';
   transcriptWrap.style.marginTop = '0';
   transcriptWrap.style.flex = '1';
-
   metaRow.appendChild(transcriptWrap);
   metaRow.appendChild(createFileNameBadge(file.name));
   col.appendChild(bubble);
@@ -3684,7 +3608,6 @@ function buildRecItem(file, token, ext){
         activeSetPlayed = null;
         activeStopWaveRaf = null;
       }
-
       if(wasActive){
         clearAutoPlayChainTimer();
         const next = row.nextElementSibling;
@@ -3736,10 +3659,7 @@ function buildRecItem(file, token, ext){
   function ratioFromClientX(clientX){
     const rect = waveform.getBoundingClientRect();
     if(!rect.width) return 0;
-    const isRtl = getComputedStyle(waveform).direction === 'rtl';
-    const offset = clientX - rect.left;
-    const ratio = offset / rect.width;
-    return Math.max(0, Math.min(1, isRtl ? 1 - ratio : ratio));
+    return Math.max(0, Math.min(1, (rect.right - clientX) / rect.width));
   }
 
   let seekToken = 0;
@@ -3928,7 +3848,6 @@ let isHoldRecording = false;
 let holdStartTouch = null;
 
 function handlePressStart(e){
-  if (hasTextToSend()) return;
   if(e.type === 'touchstart'){
     e.preventDefault();
     if(e.touches && e.touches[0]){
@@ -3937,11 +3856,12 @@ function handlePressStart(e){
   }
   if(e.button !== undefined && e.button !== 0) return;
   if(!canCurrentUserSend()) return;
+  if(hasTextToSend() || isRecording) return;
 
   holdTimer = setTimeout(() => {
     isHoldRecording = true;
     startRecording();
-  }, 200);
+  }, 350);
 }
 
 function handlePressMove(e){
@@ -3963,23 +3883,19 @@ function handlePressEnd(){
   }
   if(isHoldRecording){
     isHoldRecording = false;
-    if(isRecording){
-      stopRecording();
-    }
+    if(isRecording) stopRecording();
   }
 }
 
 actionBtn.addEventListener('mousedown', handlePressStart);
 actionBtn.addEventListener('mouseup', handlePressEnd);
 actionBtn.addEventListener('mouseleave', handlePressEnd);
-
 actionBtn.addEventListener('touchstart', handlePressStart, { passive: false });
 actionBtn.addEventListener('touchmove', handlePressMove, { passive: true });
 actionBtn.addEventListener('touchend', handlePressEnd, { passive: true });
 actionBtn.addEventListener('touchcancel', handlePressEnd, { passive: true });
 
-actionBtn.onclick = async (e) => {
-  e.preventDefault();
+actionBtn.onclick = async () => {
   if(!canCurrentUserSend()){
     alert('אין לך הרשאה לשלוח הודעות במערכת.');
     return;
@@ -4088,6 +4004,9 @@ async function sendTextMessage(text){
   const cleanPhone = packPhoneForMeta(sender.phone || sender.rawPhone);
   const userMapping = buildUserMappingString();
 
+  textMsgInput.value = '';
+  syncActionButton();
+
   if(listEl.querySelector('.status-line')) listEl.innerHTML = '';
 
   const item = document.createElement('div');
@@ -4114,11 +4033,7 @@ async function sendTextMessage(text){
     const res = await fetch(BASE_URL + 'UploadTextFile', { method: 'POST', body: form });
     const data = await res.json();
     if(data.responseStatus === 'OK'){
-      textMsgInput.value = '';
-      syncActionButton();
       setOptimisticAttribution(ttsFileName);
-      saveRecordingAttribution(ttsFileName).catch(() => {});
-
       const meta = await uploadMetaTxtFile(token, ext, baseNum, cleanPhone, sender.name);
       await backupToArchiveExt(token, 'tts', {
         ttsFileName,
@@ -4127,29 +4042,31 @@ async function sendTextMessage(text){
         txtContent: meta ? meta.txtContent : ''
       });
       setCachedTts(ttsFileName, text);
-
       statusText.innerHTML = ICON_CHECK + ' נשלח וגובה בהצלחה';
       statusText.style.display = 'flex';
       statusText.style.alignItems = 'center';
       statusText.style.gap = '6px';
       playUploadChime();
       sendTzintuk();
-
       setTimeout(async () => {
         item.remove();
-        await finalizeSentMessageAttribution(baseNum, ttsFileName);
+        try{
+          await finalizeSentMessageAttribution(baseNum, ttsFileName);
+        } finally {
+          uploadInProgress = false;
+        }
       }, 650);
     } else {
+      uploadInProgress = false;
       item.classList.add('error-item');
       statusText.className = 'status-text error';
       statusText.textContent = 'שגיאה בשליחה: ' + (data.message || data.responseStatus);
     }
   }catch(err){
+    uploadInProgress = false;
     item.classList.add('error-item');
     statusText.className = 'status-text error';
     statusText.textContent = 'שגיאה בשליחה: ' + err.message;
-  }finally{
-    uploadInProgress = false;
   }
 }
 
@@ -4299,9 +4216,7 @@ previewProgress.onclick = (e) => {
   if(wasPlaying) previewAudio.play();
 };
 
-previewCancelBtn.onclick = () => {
-  closeRecordPreview();
-};
+previewCancelBtn.onclick = () => closeRecordPreview();
 
 previewRedoBtn.onclick = () => {
   const kind = previewKind;
@@ -4351,24 +4266,22 @@ async function uploadRecording(blob){
 
   uploadInProgress = true;
 
+  const baseNum = await getNextBaseNumber(token, ext);
+  const guessedExt = getBlobExtension(blob);
+  const fileName = baseNum + '.' + guessedExt;
+  const txtFileName = baseNum + '.txt';
+
+  const form = new FormData();
+  form.append('token', token);
+  form.append('path', extPath(ext));
+  form.append('convertAudio', '1');
+  form.append('file', blob, fileName);
+
   try{
-    const baseNum = await getNextBaseNumber(token, ext);
-    const guessedExt = getBlobExtension(blob);
-    const fileName = baseNum + '.' + guessedExt;
-    const txtFileName = baseNum + '.txt';
-
-    const form = new FormData();
-    form.append('token', token);
-    form.append('path', extPath(ext));
-    form.append('convertAudio', '1');
-    form.append('file', blob, fileName);
-
     const res = await fetch(BASE_URL + 'UploadFile', {method:'POST', body: form});
     const data = await res.json();
     if(data.responseStatus === 'OK'){
       setOptimisticAttribution(fileName);
-      saveRecordingAttribution(fileName).catch(() => {});
-
       const meta = await uploadMetaTxtFile(token, ext, baseNum, cleanPhone, sender.name);
       await backupToArchiveExt(token, 'audio', {
         blob,
@@ -4384,19 +4297,23 @@ async function uploadRecording(blob){
       sendTzintuk();
       setTimeout(async () => {
         item.remove();
-        await finalizeSentMessageAttribution(baseNum, fileName);
+        try{
+          await finalizeSentMessageAttribution(baseNum, fileName);
+        } finally {
+          uploadInProgress = false;
+        }
       }, 650);
     } else {
+      uploadInProgress = false;
       item.classList.add('error-item');
       statusText.className = 'status-text error';
       statusText.textContent = 'שגיאה בהעלאה: ' + (data.message || data.responseStatus);
     }
   }catch(err){
+    uploadInProgress = false;
     item.classList.add('error-item');
     statusText.className = 'status-text error';
     statusText.textContent = 'שגיאה בהעלאה: ' + err.message;
-  }finally{
-    uploadInProgress = false;
   }
 }
 
